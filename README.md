@@ -4,12 +4,10 @@ Alfred Workflow Currency Exchange. Convert any currency to CNY.
 
 ## API
 
-The free API is from [jisuapi.com](https://www.jisuapi.com/)
+1. Apply for [Juhe's currency exchange API (全球汇率查询换算)](https://www.juhe.cn/docs/api/id/80) and copy its AppKey from 我的 API.
+2. In Alfred Preferences, open **Workflows** and select **CurrencyPython**.
+3. Click `[x]` in the workflow editor, open **Environment Variables**, and paste the key into the value field for `app_key`. Save your changes.
 
-Please apply from here:
-[https://www.jisuapi.com/api/exchange/](https://www.jisuapi.com/api/exchange/)
-
-Then fill in the appkey in Alfred Workflows Environment Variables.
 ![app_key](app_key.jpg)
 
 ## Usage

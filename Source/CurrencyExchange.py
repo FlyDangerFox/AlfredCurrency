@@ -10,8 +10,8 @@ import time
 
 class CurrencyExchange:
     # 更新API地址
-    currency_list_api = "http://op.juhe.cn/onebox/exchange/list"
-    exchange_rate_api = "http://op.juhe.cn/onebox/exchange/currency"
+    currency_list_api = "https://op.juhe.cn/onebox/exchange/list"
+    exchange_rate_api = "https://op.juhe.cn/onebox/exchange/currency"
     
     # 缓存文件路径
     cache_dir = os.path.expanduser("~/.alfred_currency_cache")
